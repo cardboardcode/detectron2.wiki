@@ -10,6 +10,7 @@ The steps below are what I executed to get started with getting started with **d
 - python `3.7`
 - pytorch `≥ 1.8`
 - torchvision `compatible with corresponding pytorch`
+- opencv `4.5.4`
 
 Refer below for the compatibilty matrix between the different versions of **pytorch** and **torchvision**.
 **Reference**: https://github.com/pytorch/pytorch/wiki/PyTorch-Versions
